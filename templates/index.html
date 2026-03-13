@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document Reader</title>
+    <style>
+        body {
+            font-family: Arial;
+            max-width: 700px;
+            margin: 40px auto;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+
+        .result {
+            margin-top: 30px;
+            padding: 15px;
+            background: #f4f4f4;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Local Document Search</h2>
+
+<form method="post" action="/ask">
+    <input type="text" name="question" placeholder="Ask something..." required>
+    <button type="submit">Search</button>
+</form>
+
+{% if answer %}
+<div class="result">
+    <b>Answer:</b><br>
+    {{ answer }}<br><br>
+    <b>File:</b> {{ file }}
+</div>
+{% endif %}
+
+</body>
+</html>

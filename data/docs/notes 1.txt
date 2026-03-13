@@ -1,0 +1,5 @@
+The invoice must be paid within 7 days.
+
+If the client does not pay on time, the agreement may be terminated.
+
+A separate service fee may apply after the due date.

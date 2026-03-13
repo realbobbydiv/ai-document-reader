@@ -1,0 +1,7 @@
+This is a sample document.
+
+The contract states that payment must be completed within 14 days.
+
+If payment is delayed, a late fee may apply.
+
+This file is used to test the document reader project.
